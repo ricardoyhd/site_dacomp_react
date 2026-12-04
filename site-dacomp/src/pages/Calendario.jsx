@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router";
+import { Button } from "../components/Button";
 import FullCalendar from "@fullcalendar/react";
 import dayGridPlugin from "@fullcalendar/daygrid";
 import interactionPlugin from "@fullcalendar/interaction";
@@ -32,7 +32,7 @@ function Calendario() {
         <div className="max-w-4xl mx-auto px-4 py-8">
             <div className="flex flex-wrap items-center justify-between gap-3">
                 <PageTitle title="Calendário:" subtitle="Confira as datas importantes e atividades no DC e UFSCar" />
-                <Link to="/evento" className="bg-dc-800 hover:bg-dc-900 text-white font-bold rounded px-4 py-2 text-sm">+ Publicar evento</Link>
+                <Button label="+ Publicar evento" to="/evento" color="purple" />    
             </div>
 
             <div className="m-3"></div>

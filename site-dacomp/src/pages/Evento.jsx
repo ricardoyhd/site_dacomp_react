@@ -63,13 +63,15 @@ function Evento() {
     return (
         <div className="max-w-3xl mx-auto px-4 py-8">
             <PageTitle title="Publicar evento:" subtitle="Aparece no calendário" />
-            <Link to="/calendario" className="inline-block mt-2 text-sm underline">← Voltar ao calendário</Link>
+            <div className="py-2 flex flex-wrap items-center justify-between">
+                <Button label="← Voltar ao calendário" to="/calendario" color="purple" />
+            </div>
             <div className="m-2"></div>
 
             {user === null && <div className="flex flex-col items-start gap-3">
-                <MessageBanner type="warning" content="Faça login para publicar eventos no calendário." />
-                <Button label="Fazer login" action={openLogin} color="purple" />
-            </div>}
+                                <MessageBanner type="warning" content="Faça login para publicar eventos no calendário." />
+                                <Button label="Fazer login" action={openLogin} color="purple" />
+                              </div>}
 
             {user !== null && <>
                 <div className="grid gap-x-4 sm:grid-cols-2">

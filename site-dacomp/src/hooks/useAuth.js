@@ -7,7 +7,7 @@ function getSavedUser() {
     return saved ? JSON.parse(saved) : null;
 }
 
-export function c() {
+export function useAuth() {
     const [user, setUser] = useState(getSavedUser);
 
     async function signIn(email, password) {

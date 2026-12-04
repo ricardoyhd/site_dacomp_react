@@ -1,4 +1,6 @@
-export function Button({ label, color, action }) {
+import { Link } from "react-router";
+
+export function Button({ label, color, action, to }) {
     let buttonColorClasses;
     if (color === 'white') {
         buttonColorClasses = 'bg-white hover:bg-dc-100 text-dc-900';
@@ -11,6 +13,10 @@ export function Button({ label, color, action }) {
     }
 
     const buttonClasses = buttonColorClasses + ' font-bold rounded-full px-5 py-2 text-sm text-center';
+
+    if (to) {
+        return <Link to={to} className={buttonClasses}>{label}</Link>;
+    }
 
     return <button onClick={action} className={buttonClasses}>{label}</button>;
 }
