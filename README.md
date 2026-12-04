@@ -1,5 +1,9 @@
 # DAComp – Site (React + Tailwind)
 
+Pedro Leal Macedo - 832768
+Ricardo Yukio Hoshino Doi - 834185
+Vinicius Ferreira Araujo - 832915
+
 Todos os dados (mural, login, eventos e ouvidoria) vêm do backend Express (pasta `backend-dacomp`), então ele precisa estar rodando.
 
 ```bash
